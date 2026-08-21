@@ -42,11 +42,11 @@ flowchart LR
 
 ## Frontend, Backend, dan Database
 
-| Bagian | Penjelasan sederhana | Contoh |
-| --- | --- | --- |
-| Frontend | Bagian website yang dilihat dan digunakan pengguna | Halaman, tombol, form |
-| Backend | Bagian yang memproses aturan aplikasi | Login, validasi, pengolahan data |
-| Database | Tempat menyimpan data | Akun, profil, daftar project |
+| Bagian   | Penjelasan sederhana                               | Contoh                           |
+| -------- | -------------------------------------------------- | -------------------------------- |
+| Frontend | Bagian website yang dilihat dan digunakan pengguna | Halaman, tombol, form            |
+| Backend  | Bagian yang memproses aturan aplikasi              | Login, validasi, pengolahan data |
+| Database | Tempat menyimpan data                              | Akun, profil, daftar project     |
 
 Contoh ketika pengguna login:
 
@@ -59,10 +59,10 @@ Contoh ketika pengguna login:
 
 Website biasanya terdiri dari tiga bagian dasar:
 
-| Teknologi | Peran |
-| --- | --- |
-| HTML | Membuat struktur halaman |
-| CSS | Mengatur tampilan halaman |
+| Teknologi  | Peran                        |
+| ---------- | ---------------------------- |
+| HTML       | Membuat struktur halaman     |
+| CSS        | Mengatur tampilan halaman    |
 | JavaScript | Memberi logika dan interaksi |
 
 Contoh sederhana:

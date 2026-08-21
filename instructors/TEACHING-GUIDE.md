@@ -6,7 +6,7 @@ Kamu tidak perlu sudah mahir coding. Ikuti langkahnya pelan-pelan, jalankan comm
 
 ## Target Belajar
 
-Setelah menyelesaikan materi ini, kamu diharapkan bisa:
+Setel		ah menyelesaikan materi ini, kamu diharapkan bisa:
 
 - Menjelaskan cara kerja website secara sederhana.
 - Memahami peran HTML, CSS, dan JavaScript.
@@ -20,13 +20,13 @@ Setelah menyelesaikan materi ini, kamu diharapkan bisa:
 
 Jika dikerjakan santai, materi ini bisa selesai dalam 1 jam 30 menit sampai 2 jam.
 
-| Urutan | Materi | Estimasi |
-| ---: | --- | ---: |
-| 1 | Persiapan perangkat | 20-40 menit |
-| 2 | Cara kerja website | 5-10 menit |
-| 3 | Git dan GitHub Basic | 35-40 menit |
-| 4 | Basic JavaScript | 35-40 menit |
-| 5 | Commit, push, dan Pull Request | 10-15 menit |
+| Urutan | Materi                         |    Estimasi |
+| -----: | ------------------------------ | ----------: |
+|      1 | Persiapan perangkat            | 20-40 menit |
+|      2 | Cara kerja website             |  5-10 menit |
+|      3 | Git dan GitHub Basic           | 35-40 menit |
+|      4 | Basic JavaScript               | 35-40 menit |
+|      5 | Commit, push, dan Pull Request | 10-15 menit |
 
 Jika waktumu terbatas, prioritaskan Modul 00, Modul 02, Task 1, dan Task 2.
 
