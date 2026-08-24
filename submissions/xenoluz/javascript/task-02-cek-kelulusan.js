@@ -30,7 +30,7 @@ function cekKelulusan(nilai) {
   }
   
   // 2. Jika nilai valid dan >= batasLulus, return "Lulus".
-  if (nilai >= 75) {
+  if (nilai >= batasLulus) {
     return "Lulus"
   } else {
     // 3. Jika nilai valid dan < batasLulus, return "Perlu belajar lagi".
