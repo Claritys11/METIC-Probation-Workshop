@@ -14,10 +14,10 @@
   node modules/03-basic-javascript/tasks/task-01-profile.js
 */
 
-const nama = "GANTI_DENGAN_NAMA_KAMU";
-const jurusan = "GANTI_DENGAN_JURUSAN_KAMU";
-const angkatan = 2026;
-const minatTeknologi = "GANTI_DENGAN_MINAT_KAMU";
+const nama = "Azka";
+const jurusan = "ICP PG";
+const angkatan = 35;
+const minatTeknologi = "Pengembangan Game - Programming";
 
 console.log("Profil Peserta MokDev");
 console.log(`Nama: ${nama}`);
