@@ -17,7 +17,7 @@
 const nama = "Azka";
 const jurusan = "ICP PG";
 const angkatan = 35;
-const minatTeknologi = "Mokdev";
+const minatTeknologi = "Pengembangan Game - Programming";
 
 console.log("Profil Peserta MokDev");
 console.log(`Nama: ${nama}`);

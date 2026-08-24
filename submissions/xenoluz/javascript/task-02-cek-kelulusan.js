@@ -25,8 +25,19 @@ function cekKelulusan(nilai) {
   // TODO: Lengkapi function ini.
   // Petunjuk:
   // 1. Cek dulu apakah nilai bukan number, lebih kecil dari 0, atau lebih besar dari 100.
+  if (!(typeof(nilai) == "number")) {
+    return "Nilai tidak valid"
+  }
+  
   // 2. Jika nilai valid dan >= batasLulus, return "Lulus".
-  // 3. Jika nilai valid dan < batasLulus, return "Perlu belajar lagi".
+  if (nilai >= 75) {
+    return "Lulus"
+  } else {
+    // 3. Jika nilai valid dan < batasLulus, return "Perlu belajar lagi".
+    return "Perlu belajar lagi"
+  }
+
+  
   return "Lengkapi function cekKelulusan";
 }
 
