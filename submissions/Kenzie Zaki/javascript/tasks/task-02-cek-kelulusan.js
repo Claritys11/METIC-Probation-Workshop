@@ -24,10 +24,25 @@ const batasLulus = 75;
 function cekKelulusan(nilai) {
   // TODO: Lengkapi function ini.
   // Petunjuk:
+  if (typeof nilai === 'string') {
+    return "Nilai tidak valid"
+  }
+  else if (nilai > 100 || nilai < 0) {
+    return "Nilai tidak valid"
+  }
+  else{
+    if (nilai >= batasLulus) {
+    return "Lulus"
+    }
+    else if (nilai < batasLulus) {
+      return "Perlu belajar lagi"
+    }
+
+  }
   // 1. Cek dulu apakah nilai bukan number, lebih kecil dari 0, atau lebih besar dari 100.
   // 2. Jika nilai valid dan >= batasLulus, return "Lulus".
   // 3. Jika nilai valid dan < batasLulus, return "Perlu belajar lagi".
-  return "Lengkapi function cekKelulusan";
+  //return "Lengkapi function cekKelulusan";
 }
 
 console.log(cekKelulusan(90));
