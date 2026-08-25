@@ -26,10 +26,10 @@ const daftarPeserta = [
 ];
 
 // TODO 1: Gunakan filter() untuk mengambil peserta yang ikut METIC.
-const anggotaMETIC = [];
+const anggotaMETIC = daftarPeserta.(filter((peserta) => peserta.ikutMETIC);
 
 // TODO 2: Gunakan map() untuk mengambil nama anggota saja.
-const namaAnggotaMETIC = [];
+const namaAnggotaMETIC = daftarPeserta.(map((peserta) => peserta.nama);
 
 console.log("Daftar anggota METIC:");
 console.log(namaAnggotaMETIC);
