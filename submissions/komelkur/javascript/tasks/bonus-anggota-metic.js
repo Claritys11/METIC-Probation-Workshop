@@ -29,7 +29,7 @@ const daftarPeserta = [
 const anggotaMETIC = daftarPeserta.filter((peserta) => peserta.ikutMETIC);
 
 // TODO 2: Gunakan map() untuk mengambil nama anggota saja.
-const namaAnggotaMETIC = daftarPeserta.map((peserta) => peserta.nama);
+const namaAnggotaMETIC = anggotaMETIC.map((peserta) => peserta.nama);
 
 console.log("Daftar anggota METIC:");
 console.log(namaAnggotaMETIC);
