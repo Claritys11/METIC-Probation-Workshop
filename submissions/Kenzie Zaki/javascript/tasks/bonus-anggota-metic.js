@@ -26,13 +26,13 @@ const daftarPeserta = [
 ];
 
 // TODO 1: Gunakan filter() untuk mengambil peserta yang ikut METIC.
-const anggotaMETIC = [];
+const anggotaMETIC = daftarPeserta.filter((nama) => nama.ikutMETIC === true);
 
 // TODO 2: Gunakan map() untuk mengambil nama anggota saja.
-const namaAnggotaMETIC = [];
+const namaAnggotaMETIC = anggotaMETIC.map((nama) => nama.nama);
+//console.log(daftarPeserta)
 
 console.log("Daftar anggota METIC:");
-console.log(namaAnggotaMETIC);
 console.log(`Total anggota METIC: ${namaAnggotaMETIC.length} orang`);
 
 console.assert(anggotaMETIC.length === 3, "Harusnya ada 3 anggota METIC");
