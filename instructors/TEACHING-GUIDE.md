@@ -20,13 +20,13 @@ Setelah menyelesaikan materi ini, kamu diharapkan bisa:
 
 Jika dikerjakan santai, materi ini bisa selesai dalam 1 jam 30 menit sampai 2 jam.
 
-| Urutan | Materi | Estimasi |
-| ---: | --- | ---: |
-| 1 | Persiapan perangkat | 20-40 menit |
-| 2 | Cara kerja website | 5-10 menit |
-| 3 | Git dan GitHub Basic | 35-40 menit |
-| 4 | Basic JavaScript | 35-40 menit |
-| 5 | Commit, push, dan Pull Request | 10-15 menit |
+| Urutan | Materi                         |    Estimasi |
+| -----: | ------------------------------ | ----------: |
+|      1 | Persiapan perangkat            | 20-40 menit |
+|      2 | Cara kerja website             |  5-10 menit |
+|      3 | Git dan GitHub Basic           | 35-40 menit |
+|      4 | Basic JavaScript               | 35-40 menit |
+|      5 | Commit, push, dan Pull Request | 10-15 menit |
 
 Jika waktumu terbatas, prioritaskan Modul 00, Modul 02, Task 1, dan Task 2.
 
@@ -60,14 +60,14 @@ Pahami cara kerja website
 
 Pastikan ini sudah siap:
 
-- [ ] Akun GitHub sudah dibuat.
-- [ ] Email GitHub sudah diverifikasi.
-- [ ] Git sudah terinstal.
-- [ ] `git --version` berhasil.
-- [ ] Node.js LTS sudah terinstal.
-- [ ] `node --version` dan `npm --version` berhasil.
-- [ ] VS Code atau editor lain sudah siap.
-- [ ] Git identity sudah diatur dengan `user.name` dan `user.email`.
+- [X] Akun GitHub sudah dibuat.
+- [X] Email GitHub sudah diverifikasi.
+- [X] Git sudah terinstal.
+- [X] `git --version` berhasil.
+- [X] Node.js LTS sudah terinstal.
+- [X] `node --version` dan `npm --version` berhasil.
+- [X] VS Code atau editor lain sudah siap.
+- [X] Git identity sudah diatur dengan `user.name` dan `user.email`.
 
 ## Workflow Git yang Dipakai
 
@@ -125,15 +125,15 @@ File di `modules/03-basic-javascript/tasks/` adalah template. Salin ke folder su
 
 Sebelum membuat Pull Request, cek:
 
-- [ ] Branch aktif bukan `main`.
-- [ ] `origin` mengarah ke fork milikmu.
-- [ ] Kamu hanya mengubah folder `submissions/<username-github>/`.
-- [ ] `profile.md` sudah terisi.
-- [ ] File JavaScript sudah dijalankan dengan `node`.
-- [ ] Tidak ada syntax error.
-- [ ] `git status` sudah diperiksa sebelum commit.
-- [ ] Commit message jelas.
-- [ ] Branch sudah di-push ke fork.
+- [X] Branch aktif bukan `main`.
+- [X] `origin` mengarah ke fork milikmu.
+- [X] Kamu hanya mengubah folder `submissions/<username-github>/`.
+- [X] `profile.md` sudah terisi.
+- [X] File JavaScript sudah dijalankan dengan `node`.
+- [X] Tidak ada syntax error.
+- [X] `git status` sudah diperiksa sebelum commit.
+- [X] Commit message jelas.
+- [X] Branch sudah di-push ke fork.
 
 Command yang berguna:
 
