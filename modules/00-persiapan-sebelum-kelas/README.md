@@ -251,18 +251,18 @@ submission/<username-github>
 
 Pastikan semua bagian ini sudah selesai:
 
-- [ ] Akun GitHub sudah dibuat.
-- [ ] Email GitHub sudah diverifikasi.
-- [ ] `git --version` berhasil.
-- [ ] `node --version` berhasil.
-- [ ] `npm --version` berhasil.
-- [ ] VS Code atau editor lain sudah siap.
-- [ ] `user.name` dan `user.email` Git sudah diatur.
-- [ ] File `hello.js` berhasil dijalankan.
-- [ ] Folder workshop sudah disiapkan.
-- [ ] Repository hasil fork sudah berhasil di-clone setelah URL diberikan.
-- [ ] `git remote -v` mengarah ke fork milik peserta.
-- [ ] Paham bahwa tugas nanti dikerjakan pada branch `submission/<username-github>`, bukan `main`.
+- [X] Akun GitHub sudah dibuat.
+- [X] Email GitHub sudah diverifikasi.
+- [X] `git --version` berhasil.
+- [X] `node --version` berhasil.
+- [X] `npm --version` berhasil.
+- [X] VS Code atau editor lain sudah siap.
+- [X] `user.name` dan `user.email` Git sudah diatur.
+- [X] File `hello.js` berhasil dijalankan.
+- [X] Folder workshop sudah disiapkan.
+- [X] Repository hasil fork sudah berhasil di-clone setelah URL diberikan.
+- [X] `git remote -v` mengarah ke fork milik peserta.
+- [X] Paham bahwa tugas nanti dikerjakan pada branch `submission/<username-github>`, bukan `main`.
 
 ## Jika Mengalami Kendala
 
